@@ -4,9 +4,9 @@
 ## Design (jump to sections)
 
 - [User Stories & Acceptance](./Design#user-stories--acceptance)
-- [Architecture & Components](./Design#Architecture--components)
-- [Data & Content](./Design#Data--content)
-- [Risks & Constraints](./Design#Risk--constraints)
+- [Architecture & Components](./Design#architecture--components)
+- [Data & Content](./Design#data--content)
+- [Risks & Constraints](./Design#risks--constraints)
 
 ## Proposal
 
