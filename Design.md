@@ -13,6 +13,7 @@ As someone who is interested in trying out new series, I want to know what other
 * **Acceptance Criterion 1:** Given that I'm looking for a new series, when I search for most popular, then series which are both recently popular and all-time popular appear.
 * **Acceptance Criterion 2:** Given that I've enjoyed a series, when I want to support the author, then I can like or support the series.
 
+_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/user-stories.md)_
 ---
 
 #### Story 2
