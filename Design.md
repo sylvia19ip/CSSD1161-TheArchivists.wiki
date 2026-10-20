@@ -58,7 +58,7 @@ As someone who wants to find a specific series, I want to be able to search with
 ### Next Steps
 - [ ] Implement general UI/layout and primary buttons (Iven, Now)
 
-_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/user-stories.md)_
+_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/user-stories.md)_
 
 
 ## Architecture & Components
