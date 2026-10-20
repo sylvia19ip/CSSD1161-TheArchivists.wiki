@@ -80,6 +80,8 @@ This section covers the architecture for this project, including software, platf
 - [ ] Link Figma prototype to repository (Alyssa, 10/30/26)
 
 
+_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/Architecture.md)_
+
 ## Data & Content
 
 ### Context:
@@ -103,6 +105,9 @@ This segment will include what the website will hold in term of data and content
 
 ### Next Steps
 - [ ] verify with groupmates - alyssa, october 20th
+
+
+_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/Data-content.md)_
 
 
 ## Risks & Constraints
@@ -137,3 +142,6 @@ When opening a new book to read the most recent chapters show up first and it is
 
 - [ ] TBD
 - [ ] TBD
+
+
+_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/Risk-constraints.md)_
