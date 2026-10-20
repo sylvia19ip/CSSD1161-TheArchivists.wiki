@@ -2,8 +2,8 @@
 ## User Stories & Acceptance
 <!-- paste content from docs/design/user-stories.md -->
 ## Architecture & Components
-<!-- paste content from docs/design/architecture.md -->
+<!-- paste content from docs/design/Architecture.md -->
 ## Data & Content
-<!-- paste content from docs/design/data-content.md -->
+<!-- paste content from docs/design/Data-content.md -->
 ## Risks & Constraints
-<!-- paste content from docs/design/risks-constraints.md --> 
+<!-- paste content from docs/design/Risk-constraints.md --> 
