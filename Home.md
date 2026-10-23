@@ -8,6 +8,10 @@
 - [Data & Content](./Design#data--content)
 - [Risks & Constraints](./Design#risks--constraints)
 
+## Project Status Updates
+
+- [Week 5 Project Update](./week-5-Project-Update)
+
 ## Proposal
 
 - Placeholder (Week 6)
