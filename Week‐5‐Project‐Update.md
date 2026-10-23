@@ -75,4 +75,4 @@
 
 ---
 
-_Source: [Week 5 Project Update — Repository](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/main/docs/updates/week-5.md)_
+_Source: [Source](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/main/docs/updates/week-5.md)_
