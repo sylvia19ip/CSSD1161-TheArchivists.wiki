@@ -10,7 +10,7 @@
 
 ## Project Status Updates
 
-- [Week 5 Project Update](./week-5-Project-Update)
+- [Week 5 Project Update](./Week-5-Project-Update)
 
 ## Proposal
 
