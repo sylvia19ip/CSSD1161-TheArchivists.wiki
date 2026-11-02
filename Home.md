@@ -14,4 +14,4 @@
 
 ## Proposal
 
-- Placeholder (Week 6)
+- [Design Proposal](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Design-Proposal)
