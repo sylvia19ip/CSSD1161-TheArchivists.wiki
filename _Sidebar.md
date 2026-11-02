@@ -9,4 +9,4 @@
 - **Project Status Updates**
   - [Week 5 Project Update](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Week%E2%80%905%E2%80%90Project%E2%80%90Update)
 
-- [[Proposal]]
+- [Design Proposal](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Design-Proposal)
