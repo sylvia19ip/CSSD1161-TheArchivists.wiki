@@ -165,27 +165,27 @@ The following screenshots show the six main screens of our Figma prototype.
 
 **Home Screen**
 
-![Home Screen](./resources/design-document/home.png)
+![Home Screen](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/a10271f874c187db21a1871d7874796ad703a4ee/docs/resources/design-document/home.png)
 
 **Browse Series**
 
-![Browse Series](./resources/design-document/browse.png)
+![Browse Series](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/a10271f874c187db21a1871d7874796ad703a4ee/docs/resources/design-document/browse.png)
 
 **Series Details**
 
-![Series Details](./resources/design-document/series-details.png)
+![Series Details](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/a10271f874c187db21a1871d7874796ad703a4ee/docs/resources/design-document/series-details.png)
 
 **Chapter Reader**
 
-![Chapter Reader](./resources/design-document/chapter-reader.png)
+![Chapter Reader](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/a10271f874c187db21a1871d7874796ad703a4ee/docs/resources/design-document/chapter-reader.png)
 
 **Creator Portal**
 
-![Creator Portal](./resources/design-document/creator-portal.png)
+![Creator Portal](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/a10271f874c187db21a1871d7874796ad703a4ee/docs/resources/design-document/creator-portal.png)
 
 **My Library**
 
-![My Library](./resources/design-document/library.png)
+![My Library](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/a10271f874c187db21a1871d7874796ad703a4ee/docs/resources/design-document/library.png)
 
 
 ---
