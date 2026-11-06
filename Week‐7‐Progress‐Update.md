@@ -53,3 +53,7 @@
 - **Wiki Home:** https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki
 - **This document (uploaded):** week-7.md
 - **Any notes for TA:** None
+
+---
+
+_Source: [Source](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/main/docs/updates/week-7.md)_
