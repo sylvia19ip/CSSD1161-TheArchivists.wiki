@@ -11,4 +11,4 @@
   - [Week 7 Project Update](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Week%E2%80%907%E2%80%90Project%E2%80%90Update)
   - [Week 9 Project Update](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Week%E2%80%909%E2%80%90Project%E2%80%90Update)
 - **Proposal**
-- [Design Proposal](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Design-Proposal)
+  - [Design Proposal](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Design-Proposal)
