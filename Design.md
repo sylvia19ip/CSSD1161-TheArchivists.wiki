@@ -56,9 +56,9 @@ As someone who wants to find a specific series, I want to be able to search with
 - **Target Audience & Scope**: Focus initial design efforts on improving navigation for active Manga/Manhwa readers while streamlining the chapter upload workflow for creators
 
 ### Next Steps
-- [ ] Implement general UI/layout and primary buttons (Iven, Now)
+- [X] Implement general UI/layout and primary buttons (Iven, 10/20/26)
 
-_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/user-stories.md)_
+_Source: [repo version at this commit](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/user-stories.md)_
 
 
 ## Architecture & Components
@@ -101,13 +101,13 @@ This segment will include what the website will hold in term of data and content
     - rating system
 
 ### Decisions
-- verify whether or not the list is adequate, too much or too little - alyssa, october 20th
+- Verify whether or not the list is adequate, too much or too little - Alyssa, 10/20/26
 
 ### Next Steps
-- [ ] verify with groupmates - alyssa, october 20th
+- [X] verify with groupmates - Alyssa, 10/20/26
 
 
-_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/Data-content.md)_
+_Source: [repo version at this commit](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/Data-content.md)_
 
 
 ## Risks & Constraints
@@ -144,4 +144,4 @@ When opening a new book to read the most recent chapters show up first and it is
 - [ ] TBD
 
 
-_Source: [repo version at this commit](https://github.com/heightcomplex/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/Risk-constraints.md)_
+_Source: [repo version at this commit](https://github.com/sylvia19ip/CSSD1161-TheArchivists/blob/b3633f4ea729e42ac9f0a690bbcc5d08dcf67509/docs/design/Risk-constraints.md)_
