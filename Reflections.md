@@ -5,6 +5,16 @@ This page contains the individual reflections of The Archivists team members for
 
 ---
 
+
+## Team Reflection
+
+Throughout this semester, we have developed a variety of workplace skills, most notably in teamwork and communication. Our group successfully divided tasks, managed deadlines, and resolved conflicts effectively. Establishing a primary communication platform allowed us to stay aligned, delegate responsibilities, and hold one another accountable for meeting due dates.
+
+Our main challenge was coordinating schedules to meet in person for initial brainstorming and project documentation. To overcome this, we adopted a mixed approach, combining short sprints after lab sessions with consistent online discussions. Looking ahead, we recognize the need to improve how we collaborate on deciding app functionalities and design elements. However, learning to use tools like Figma and Google Docs as a team proved invaluable, enabling us to divide key features and work simultaneously on different sections. Ultimately, our ability to navigate complex group dynamics and deliver results together has grown significantly since the start of the semester.
+
+---
+
+
 ## Individual Reflection: Alyssa Brown
 
 This collaboration assignment helped me learn about and explore real softwares used in the workplace. This includes Figma, Github, VS code and others. Group work is something we've all been well versed in as avoiding working in teams is near impossible, the length of time we've had to work for has been abnormal and gave me a look into the work space. The demanding schedule, collaboration requirements, and pressure to be a good team member whilst balancing work, studying and personal life truly gave me a new perspective of the workflow found in the real world. Plus having to deal with groups members when you didn't know what was going on with them and couldn't receive responses gave a different view to when I myself was difficult to work with due to my own issue. In addition, these tools were unfamiliar, so lots and trial and error was documented along the way. As a group we had to figure out how to make things work for what we wanted to create. This project gave me experience in workplace judgement, ethics and professional interactions, as well as experience with new software programs.
