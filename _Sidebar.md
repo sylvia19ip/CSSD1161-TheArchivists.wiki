@@ -14,8 +14,12 @@
 - **Proposal**
   - [Design Proposal](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Design-Proposal)
 
+
 - **Reflections**
-  - [Individual Reflections](./Reflections)
+  - [Team Reflection](./Reflections#team-reflection)
+  - [Individual Reflections](./Reflections#individual-reflection-alyssa-brown)
+
+
 
 - **Final Documentation**
   - [User Guide](./Final-Documentation#1-user-guide)
