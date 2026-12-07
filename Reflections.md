@@ -1,7 +1,9 @@
 
 # Reflections
 
-This page contains the individual reflections of The Archivists team members for CSSD1161.
+
+This page contains the team and individual reflections of The Archivists members for CSSD1161, highlighting their experiences, challenges, and lessons learned throughout the project.
+
 
 ---
 
