@@ -20,7 +20,8 @@
 
 ## Reflections
 
-- [Individual Reflections](./Reflections)
+- [Team and Individual Reflections](./Reflections)
+
 
 
 ## Final Documentation
